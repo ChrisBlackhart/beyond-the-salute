@@ -36,7 +36,7 @@ Each slot is marked in `index.html` with an HTML comment that contains the exact
 
 | Asset | Put the file here | Then edit |
 |---|---|---|
-| **PSA video** | `assets/video/thank-you-for-your-service.mp4` + poster `assets/video/psa-poster.jpg` (+ optional captions `.en.vtt`) | Replace the `.media-placeholder` div in the **PSA** section with the `<video>` snippet in the comment above it. For YouTube/Vimeo, paste the `<iframe>` there instead. |
+| **PSA video** | `assets/video/thank-you-for-your-service.mp4` (must be under 100 MB for GitHub). Optional still: `assets/video/psa-poster.jpg` | Nothing. The page detects the file, replaces the title card with a video player, and changes the top button to "Watch the PSA". |
 | **Static ad** | `assets/ad/thank-you-for-your-service-ad.jpg` (4:5, about 1600 × 2000 px) | Replace the `.ad-placeholder` div with the `<img>` snippet in the comment. Write real alt text that describes the image and repeats the ad's words. Different ratio? Change `aspect-ratio` on `.media-frame--ad` in the CSS. |
 | **Logo** | `assets/logo/beyond-the-salute-mark.svg` (and optionally `favicon.svg`) | Replace the inline `<svg class="brand-mark">` in the header. Uncomment the favicon `<link>` in `<head>`. |
 | **Hero still** (optional) | `assets/images/hero.jpg` (2400 px+ wide, a PSA frame) | Uncomment the `<img>` inside `.hero-media`. A dark overlay is applied automatically so the headline stays readable. Keep `alt=""` since it's decorative. |

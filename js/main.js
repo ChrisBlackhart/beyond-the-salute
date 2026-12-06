@@ -41,6 +41,20 @@
     });
   }
 
+  /* PSA: swap the title card for the player once the video file exists */
+  var video = document.querySelector("[data-psa-video]");
+  var card = document.querySelector("[data-psa-card]");
+  var cta = document.querySelector("[data-psa-cta]");
+  if (video && card) {
+    var showVideo = function () {
+      video.hidden = false;
+      card.hidden = true;
+      if (cta) cta.textContent = "Watch the PSA";
+    };
+    if (video.readyState >= 1) showVideo();
+    else video.addEventListener("loadedmetadata", showVideo, { once: true });
+  }
+
   /* Gentle reveal on scroll (CSS skips the effect for reduced motion) */
   var items = document.querySelectorAll(".reveal");
   if (!("IntersectionObserver" in window)) {

@@ -81,7 +81,7 @@
         <div class="hero-actions reveal">
           <a class="btn btn-primary" href="#campaign">
             <svg class="btn-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg>
-            Watch the PSA
+            <span data-psa-cta>See the Film</span>
           </a>
           <a class="btn btn-quiet" href="#why">Beyond the Words</a>
         </div>
@@ -110,30 +110,25 @@
 
         <div class="psa-layout">
           <!--
-            PSA VIDEO SLOT
-            Option A (self-hosted file): put the video at assets/video/thank-you-for-your-service.mp4
-            and a poster frame at assets/video/psa-poster.jpg, then replace the whole
-            .media-placeholder div below with:
-
-              <video controls preload="metadata" playsinline
-                     poster="assets/video/psa-poster.jpg"
-                     aria-describedby="psa-caption">
-                <source src="assets/video/thank-you-for-your-service.mp4" type="video/mp4">
-                <track kind="captions" src="assets/video/thank-you-for-your-service.en.vtt" srclang="en" label="English" default>
-              </video>
-
-            Option B (YouTube / Vimeo): replace the placeholder div with the platform's
-            <iframe> embed and add title="Thank You for Your Service — PSA".
-            The .media-frame wrapper keeps everything at 16:9 either way.
+            PSA VIDEO SLOT: no code changes needed.
+            Drop the finished film into the repo at:
+              assets/video/thank-you-for-your-service.mp4   (under 100 MB for GitHub)
+            Optional: assets/video/psa-poster.jpg (a still shown before play)
+            The page detects the file and swaps the title card for a video player.
+            Until then, the title card below is shown.
           -->
-          <figure class="media-frame media-frame--video reveal">
-            <div class="media-placeholder" role="img" aria-label="Placeholder for the Thank You for Your Service PSA. The film is not yet available.">
-              <span class="timecode" aria-hidden="true">00:00:00:00</span>
-              <span class="play-glyph" aria-hidden="true">
-                <svg viewBox="0 0 16 16"><path d="M5 3v10l8-5z" fill="currentColor"/></svg>
-              </span>
+          <figure class="media-frame media-frame--video reveal" data-psa>
+            <video class="psa-video" controls preload="metadata" playsinline hidden
+                   poster="assets/video/psa-poster.jpg"
+                   aria-label="Thank You for Your Service, public service announcement"
+                   data-psa-video>
+              <source src="assets/video/thank-you-for-your-service.mp4" type="video/mp4">
+            </video>
+            <div class="media-placeholder" data-psa-card>
+              <span class="placeholder-kicker">Beyond the Salute presents</span>
               <span class="placeholder-title">Thank You for Your Service</span>
-              <span class="placeholder-note">Public service announcement. Film coming soon.</span>
+              <span class="placeholder-rule" aria-hidden="true"></span>
+              <span class="placeholder-note">A public service announcement</span>
             </div>
             <figcaption id="psa-caption" class="media-caption">
               A Beyond the Salute public service announcement.

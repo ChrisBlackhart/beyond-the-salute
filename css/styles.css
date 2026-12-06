@@ -63,6 +63,7 @@ body {
 }
 
 img, video, iframe { display: block; max-width: 100%; }
+[hidden] { display: none !important; }
 
 h1, h2, h3 {
   font-family: var(--font-display);
@@ -410,7 +411,9 @@ a { color: inherit; }
 /* ---------- Media frames (PSA + ad) ---------- */
 .media-frame { margin: 0; display: grid; gap: .9rem; min-width: 0; }
 
-.media-frame--video > :first-child { aspect-ratio: 16 / 9; width: 100%; }
+.media-frame--video > video,
+.media-frame--video > .media-placeholder { aspect-ratio: 16 / 9; width: 100%; }
+.media-frame--video > video { object-fit: contain; }
 .media-frame--ad    > :first-child { aspect-ratio: 4 / 5;  width: 100%; }
 
 .media-frame video,
@@ -478,13 +481,28 @@ a { color: inherit; }
 }
 .play-glyph svg { width: 36%; transform: translateX(8%); }
 
+.placeholder-kicker {
+  font-family: var(--font-mono);
+  font-size: .72rem;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--steel-text);
+}
 .placeholder-title {
   font-family: var(--font-display);
-  font-stretch: 85%;
-  font-weight: 700;
-  font-size: var(--step-1);
+  font-stretch: 80%;
+  font-weight: 800;
+  font-size: var(--step-3);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
 }
-.placeholder-note { font-size: var(--step--1); color: var(--steel-text); }
+.placeholder-rule { width: 2.5rem; height: 1px; background: var(--brass); }
+.placeholder-note {
+  font-size: var(--step--1);
+  letter-spacing: .04em;
+  color: var(--steel-text);
+}
 
 /* ---------- PSA ---------- */
 .psa-layout {
