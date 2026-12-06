@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Beyond the Salute | Thank You for Your Service</title>
+  <meta name="description" content="Thank You for Your Service, a campaign by Beyond the Salute. A thank you is not enough. Honor service with action.">
+  <meta name="theme-color" content="#0D1117">
+
+  <!-- Open Graph: replace og:image with a still from the PSA once available (see README) -->
+  <meta property="og:title" content="A thank you is not enough. | Beyond the Salute">
+  <meta property="og:description" content="Honor service with action.">
+  <!-- <meta property="og:image" content="assets/images/og-share.jpg"> -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <!-- <link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml"> -->
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="site-header" data-header>
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Beyond the Salute, back to top">
+        <!-- LOGO: replace this inline mark with assets/logo/beyond-the-salute-mark.svg when final -->
+        <svg class="brand-mark" viewBox="0 0 28 12" aria-hidden="true" focusable="false">
+          <rect x="0.5" y="0.5" width="27" height="11" rx="1" fill="none" stroke="currentColor"/>
+          <rect x="4" y="3" width="4" height="6" fill="currentColor" opacity=".35"/>
+          <rect x="12" y="3" width="4" height="6" fill="currentColor"/>
+          <rect x="20" y="3" width="4" height="6" fill="currentColor" opacity=".35"/>
+        </svg>
+        <span class="brand-name">Beyond the Salute</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span class="nav-toggle-label">Menu</span>
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary" data-nav>
+        <ul>
+          <li><a href="#campaign">The Campaign</a></li>
+          <li><a href="#why">Why It Matters</a></li>
+          <li><a href="#action" class="nav-cta">Take Action</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <!--
+        HERO MEDIA SLOT
+        When a PSA still exists, uncomment the <img> below and place the file at
+        assets/images/hero.jpg (min 2400px wide). The overlay keeps text legible.
+      -->
+      <div class="hero-media" aria-hidden="true">
+        <!-- <img src="assets/images/hero.jpg" alt="" loading="eager" fetchpriority="high"> -->
+      </div>
+
+      <div class="wrap hero-inner">
+        <p class="eyebrow reveal">
+          <span class="eyebrow-org">Beyond the Salute</span>
+          <span class="eyebrow-sep" aria-hidden="true"></span>
+          <span>Thank You for Your Service campaign</span>
+        </p>
+
+        <h1 class="hero-title reveal" id="hero-title">A thank you is not&nbsp;enough.</h1>
+
+        <p class="hero-lede reveal">
+          We honor veterans with our words. Real gratitude means standing beside them
+          after the uniform comes off.
+        </p>
+
+        <div class="hero-actions reveal">
+          <a class="btn btn-primary" href="#campaign">
+            <svg class="btn-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg>
+            Watch the PSA
+          </a>
+          <a class="btn btn-quiet" href="#why">Beyond the Words</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ONE MESSAGE, THREE FORMS ============ -->
+    <section class="forms-strip" aria-label="How the campaign is told">
+      <div class="wrap forms-grid">
+        <p class="forms-intro reveal">One message, told three ways.</p>
+        <dl class="forms-list reveal">
+          <div><dt>The film</dt><dd>tells the story.</dd></div>
+          <div><dt>The print ad</dt><dd>compresses it into one image.</dd></div>
+          <div><dt>This page</dt><dd>is where you act on it.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============ PSA ============ -->
+    <section class="section psa" id="campaign" aria-labelledby="psa-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="label reveal">The Film</p>
+          <h2 class="section-title reveal" id="psa-title">Thank You for Your Service</h2>
+        </header>
+
+        <div class="psa-layout">
+          <!--
+            PSA VIDEO SLOT
+            Option A (self-hosted file): put the video at assets/video/thank-you-for-your-service.mp4
+            and a poster frame at assets/video/psa-poster.jpg, then replace the whole
+            .media-placeholder div below with:
+
+              <video controls preload="metadata" playsinline
+                     poster="assets/video/psa-poster.jpg"
+                     aria-describedby="psa-caption">
+                <source src="assets/video/thank-you-for-your-service.mp4" type="video/mp4">
+                <track kind="captions" src="assets/video/thank-you-for-your-service.en.vtt" srclang="en" label="English" default>
+              </video>
+
+            Option B (YouTube / Vimeo): replace the placeholder div with the platform's
+            <iframe> embed and add title="Thank You for Your Service — PSA".
+            The .media-frame wrapper keeps everything at 16:9 either way.
+          -->
+          <figure class="media-frame media-frame--video reveal">
+            <div class="media-placeholder" role="img" aria-label="Placeholder for the Thank You for Your Service PSA. The film is not yet available.">
+              <span class="timecode" aria-hidden="true">00:00:00:00</span>
+              <span class="play-glyph" aria-hidden="true">
+                <svg viewBox="0 0 16 16"><path d="M5 3v10l8-5z" fill="currentColor"/></svg>
+              </span>
+              <span class="placeholder-title">Thank You for Your Service</span>
+              <span class="placeholder-note">Public service announcement. Film coming soon.</span>
+            </div>
+            <figcaption id="psa-caption" class="media-caption">
+              A Beyond the Salute public service announcement.
+            </figcaption>
+          </figure>
+
+          <div class="psa-copy">
+            <p class="reveal">
+              We say it in airports and at ballgames, at ceremonies and homecomings.
+              We mean it every time.
+            </p>
+            <p class="reveal">
+              Our film follows one veteran through the years after his service, and the
+              five words that follow him everywhere he goes. The question it leaves you
+              with is simple: what does a thank you mean once the applause stops?
+            </p>
+            <p class="fine reveal">The veteran in this film is a fictional character portrayed for this campaign.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CORE MESSAGE ============ -->
+    <section class="section why" id="why" aria-labelledby="why-title">
+      <div class="wrap">
+        <div class="why-intro">
+          <h2 class="section-title section-title--xl reveal" id="why-title">Gratitude should not end when service&nbsp;does.</h2>
+          <div class="why-copy">
+            <p class="reveal">
+              Ceremony matters. Recognition matters. But service doesn't end at the final
+              salute. Veterans carry it with them into the job search, the housing market,
+              and the benefits system, long after the parade is over.
+            </p>
+            <p class="reveal">
+              Honoring that service means showing up for the years that come after it.
+            </p>
+          </div>
+        </div>
+
+        <ul class="pillars" role="list">
+          <li class="pillar reveal">
+            <h3 class="pillar-title">Housing</h3>
+            <p>A safe, stable home should not become uncertain after service.</p>
+          </li>
+          <li class="pillar reveal">
+            <h3 class="pillar-title">Employment</h3>
+            <p>Military service should never become a disadvantage in civilian working life.</p>
+          </li>
+          <li class="pillar reveal">
+            <h3 class="pillar-title">Support</h3>
+            <p>Veterans deserve real access to the resources and community they need after leaving uniform.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ INTERSTITIAL ============ -->
+    <section class="interstitial" aria-label="Campaign statement">
+      <div class="wrap">
+        <p class="interstitial-line reveal">We thanked them when they&nbsp;served.</p>
+        <p class="interstitial-line interstitial-line--strong reveal">What happens when they need&nbsp;us?</p>
+      </div>
+    </section>
+
+    <!-- ============ STATIC AD ============ -->
+    <section class="section ad" aria-labelledby="ad-title">
+      <div class="wrap ad-layout">
+        <div class="ad-copy">
+          <p class="label reveal">The Print</p>
+          <h2 class="section-title reveal" id="ad-title">One image. The same five&nbsp;words.</h2>
+          <p class="reveal">
+            The campaign's print ad returns to the film's veteran years after he received
+            his Purple Heart. It asks you to hold two things at once: the honor we gave
+            him, and the life that followed.
+          </p>
+        </div>
+
+        <!--
+          STATIC AD SLOT
+          Place final artwork at assets/ad/thank-you-for-your-service-ad.jpg
+          (recommended 1600 x 2000 px, 4:5). Then replace the .ad-placeholder div with:
+
+            <img src="assets/ad/thank-you-for-your-service-ad.jpg"
+                 width="1600" height="2000" loading="lazy"
+                 alt="[Describe the image: e.g. A veteran sits on a city sidewalk ... ] Text reads:
+                      Thank you for your service. A thank you is not enough. Honor service with action.">
+
+          If your ad uses a different ratio, change aspect-ratio on .media-frame--ad in css/styles.css.
+        -->
+        <figure class="media-frame media-frame--ad reveal">
+          <div class="ad-placeholder" role="img" aria-label="Placeholder layout for the campaign print ad. Final artwork is not yet available.">
+            <span class="ad-ph-tag" aria-hidden="true">Artwork placeholder</span>
+            <div class="ad-ph-type" aria-hidden="true">
+              <span class="ad-ph-headline">Thank you for your service.</span>
+              <span class="ad-ph-line">A thank you is not enough.</span>
+              <span class="ad-ph-sub">Honor service with action.</span>
+              <span class="ad-ph-org">Beyond the Salute</span>
+            </div>
+          </div>
+          <figcaption class="media-caption">Thank You for Your Service, print advertisement.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ TAKE ACTION ============ -->
+    <section class="section action" id="action" aria-labelledby="action-title">
+      <div class="wrap">
+        <header class="action-head">
+          <p class="label reveal">Take Action</p>
+          <h2 class="section-title section-title--xl reveal" id="action-title">Honor service with&nbsp;action.</h2>
+          <p class="action-lede reveal">Learn. Advocate. Support veterans in your community.</p>
+        </header>
+
+        <ul class="actions" role="list">
+          <li class="action-item reveal">
+            <h3>Learn</h3>
+            <p>Understand what veterans can face after separation: finding work, keeping housing, and navigating benefits.</p>
+          </li>
+          <li class="action-item reveal">
+            <h3>Advocate</h3>
+            <p>Ask your representatives how they support veterans after service, not only during it.</p>
+          </li>
+          <li class="action-item reveal">
+            <h3>Show up</h3>
+            <p>Hire, mentor, and stand beside the veterans in your own community.</p>
+          </li>
+        </ul>
+
+        <!--
+          ACTION LINKS
+          "Find Veteran Resources" points to the official U.S. Department of Veterans Affairs site.
+          "Learn More" currently returns to the campaign section. Swap in verified destinations when ready.
+        -->
+        <div class="action-buttons reveal">
+          <a class="btn btn-primary" href="https://www.va.gov/" target="_blank" rel="noopener">
+            Find Veteran Resources
+            <span class="visually-hidden">(opens VA.gov in a new tab)</span>
+            <svg class="btn-icon btn-icon--after" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M5 3h8v8M13 3 3 13" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+          </a>
+          <a class="btn btn-quiet" href="#why">Learn More</a>
+        </div>
+
+        <p class="action-notes reveal">
+          Beyond the Salute does not collect donations. We point people toward established veteran resources.
+        </p>
+        <p class="crisis reveal">
+          <strong>Veteran in crisis, or worried about one?</strong>
+          Dial 988, then press 1, to reach the Veterans Crisis Line.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <p class="footer-name">Beyond the Salute</p>
+        <p class="footer-tag">A thank you is not enough.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#campaign">The Campaign</a>
+        <a href="#why">Why It Matters</a>
+        <a href="#action">Take Action</a>
+      </nav>
+      <p class="disclosure">
+        Beyond the Salute is a fictional advocacy organization created as part of a COMM 201 media project.
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
