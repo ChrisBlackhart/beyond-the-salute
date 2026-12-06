@@ -113,13 +113,13 @@
             PSA VIDEO SLOT: no code changes needed.
             Drop the finished film into the repo at:
               assets/video/thank-you-for-your-service.mp4   (under 100 MB for GitHub)
-            Optional: assets/video/psa-poster.jpg (a still shown before play)
+            Optional still before play: add poster="assets/video/psa-poster.jpg"
+            to the <video> tag and put the image there.
             The page detects the file and swaps the title card for a video player.
             Until then, the title card below is shown.
           -->
           <figure class="media-frame media-frame--video reveal" data-psa>
             <video class="psa-video" controls preload="metadata" playsinline hidden
-                   poster="assets/video/psa-poster.jpg"
                    aria-label="Thank You for Your Service, public service announcement"
                    data-psa-video>
               <source src="assets/video/thank-you-for-your-service.mp4" type="video/mp4">

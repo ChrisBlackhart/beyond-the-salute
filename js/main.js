@@ -47,6 +47,9 @@
   var cta = document.querySelector("[data-psa-cta]");
   if (video && card) {
     var showVideo = function () {
+      if (video.videoWidth && video.videoHeight) {
+        video.style.aspectRatio = video.videoWidth + " / " + video.videoHeight;
+      }
       video.hidden = false;
       card.hidden = true;
       if (cta) cta.textContent = "Watch the PSA";
