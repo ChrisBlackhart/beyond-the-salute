@@ -58,6 +58,27 @@
     else video.addEventListener("loadedmetadata", showVideo, { once: true });
   }
 
+  /* Advocate: copy the campaign link to share */
+  var copyBtn = document.querySelector("[data-copy-link]");
+  if (copyBtn) {
+    var label = copyBtn.querySelector("[data-copy-label]");
+    var url = location.origin + location.pathname;
+    var setLabel = function (text) {
+      label.textContent = text;
+      setTimeout(function () { label.textContent = "Copy campaign link"; }, 2500);
+    };
+    copyBtn.addEventListener("click", function () {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(
+          function () { setLabel("Link copied"); },
+          function () { setLabel(url); }
+        );
+      } else {
+        setLabel(url);
+      }
+    });
+  }
+
   /* Gentle reveal on scroll (CSS skips the effect for reduced motion) */
   var items = document.querySelectorAll(".reveal");
   if (!("IntersectionObserver" in window)) {

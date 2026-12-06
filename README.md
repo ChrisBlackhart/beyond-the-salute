@@ -44,9 +44,17 @@ Each slot is marked in `index.html` with an HTML comment that contains the exact
 
 ## Links
 
-- **Find Veteran Resources** points to the official U.S. Department of Veterans Affairs site, https://www.va.gov/.
-- **Learn More** scrolls back to *Why It Matters*. Swap in a verified destination when you have one.
-- The Take Action section includes the Veterans Crisis Line instruction (dial 988, then press 1). Remove it if you don't want it.
+The Take Action section follows the PSA: **Donate, Advocate, Volunteer**. Every external link was checked on 2026-12-06 and goes to the organization's own site.
+
+| Action | Links |
+|---|---|
+| Donate | National Coalition for Homeless Veterans (nchv.org/donate), U.S.VETS (usvets.org/donate) |
+| Advocate | Find your U.S. Representative (house.gov), Contact your U.S. Senators (senate.gov), VA Homeless Programs (department.va.gov/homeless), plus a "Copy campaign link" button |
+| Volunteer | Volunteer with the VA (volunteer.va.gov), U.S.VETS (usvets.org/take-action/volunteer), Volunteers of America (voa.org/volunteer) |
+
+- **Find Veteran Resources** points to https://www.va.gov/. **Learn More** scrolls back to *Why It Matters*.
+- Hotlines shown: Veterans Crisis Line (dial 988, then press 1) and the VA National Call Center for Homeless Veterans (877-424-3838), both confirmed on va.gov.
+- Beyond the Salute itself never collects donations or offers services; the page says so next to the links and in the footer.
 
 ## Content rules this site follows
 
